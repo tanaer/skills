@@ -51,5 +51,5 @@ ln -sfn ~/skills/design/ui-deslop ~/.claude/skills/ui-deslop
 
 | Skill | 类别 | 用途 | 来源 |
 |---|---|---|---|
-| [ui-deslop](design/ui-deslop/SKILL.md) | design | 去掉界面里的"AI 味"：约束文案、视觉、布局、交互稳定性和组件复用，改完在浏览器里验证 | [@Jackmudr](https://x.com/Jackmudr/status/2135583785118994541)，原始规则出自 [@gwevans6](https://x.com/gwevans6/status/2135441238375489556) |
+| [ui-deslop](design/ui-deslop/SKILL.md) | design | 去掉界面里的"AI 味"：约束文案、视觉、布局、交互稳定性和组件复用，改完在浏览器里验证；含参考网站与素材来源，先看截图再定方向 | [@Jackmudr](https://x.com/Jackmudr/status/2135583785118994541)，原始规则出自 [@gwevans6](https://x.com/gwevans6/status/2135441238375489556)；参考网站清单来自一条推文（10 个设计网站，原链接未知） |
 | [composing-web-games](dev/composing-web-games/SKILL.md) | dev | 做网页游戏前先选现成库：引擎、物理、特效、地形、音效、摇杆、联机，附版本冲突、许可证和体积 | [@JamesDa55049936](https://x.com/JamesDa55049936/status/2138417351460864376) |
