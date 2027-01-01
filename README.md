@@ -53,3 +53,4 @@ ln -sfn ~/skills/design/ui-deslop ~/.claude/skills/ui-deslop
 |---|---|---|---|
 | [ui-deslop](design/ui-deslop/SKILL.md) | design | 去掉界面里的"AI 味"：约束文案、视觉、布局、交互稳定性和组件复用，改完在浏览器里验证；含参考网站与素材来源，先看截图再定方向；附动效参数表和配色脚本 | [@Jackmudr](https://x.com/Jackmudr/status/2135583785118994541)，原始规则出自 [@gwevans6](https://x.com/gwevans6/status/2135441238375489556)；参考网站清单来自一条推文（10 个设计网站，原链接未知）；开源仓库清单来自 [@SeTi553191](https://x.com/SeTi553191/status/2138551691159220443)；动效数值整理自 [emilkowalski/skills](https://github.com/emilkowalski/skills)（MIT） |
 | [composing-web-games](dev/composing-web-games/SKILL.md) | dev | 做网页游戏前先选现成库：引擎、物理、特效、地形、音效、摇杆、联机，附版本冲突、许可证和体积 | [@JamesDa55049936](https://x.com/JamesDa55049936/status/2138417351460864376) |
+| [x-research](research/x-research/SKILL.md) | research | 用 Glasser 检索 X 做账号、项目、话题调研，输出带链接的结论，并可用 gpt-image 出信息图 | [@wolfyxbt](https://x.com/wolfyxbt/status/2108139133403312467)，改编自 [wolfyxbt/groking](https://github.com/wolfyxbt/groking)（MIT） |
